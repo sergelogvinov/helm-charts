@@ -10461,6 +10461,27 @@ entries:
     version: 0.1.0
   openvpn:
   - apiVersion: v2
+    appVersion: 2.7.10
+    created: "2026-12-05T00:39:01.323079483Z"
+    description: OpenVPN in kubernetes
+    digest: a629c2eab4def2ef6a97002bd9401f9f662d0f52f62086cd4148596e43a09412
+    home: https://github.com/sergelogvinov/helm-charts
+    icon: https://raw.githubusercontent.com/sergelogvinov/helm-charts/main/charts/openvpn/icon.png
+    keywords:
+    - openvpn
+    - vpn
+    maintainers:
+    - name: sergelogvinov
+      url: https://github.com/sergelogvinov
+    name: openvpn
+    sources:
+    - https://github.com/sergelogvinov/helm-charts/tree/master/charts/openvpn
+    - https://openvpn.net
+    type: application
+    urls:
+    - https://github.com/sergelogvinov/helm-charts/releases/download/openvpn-0.8.2/openvpn-0.8.2.tgz
+    version: 0.8.2
+  - apiVersion: v2
     appVersion: 2.7.3
     created: "2026-10-16T11:42:29.79356584Z"
     description: OpenVPN in kubernetes
@@ -22511,4 +22532,4 @@ entries:
     urls:
     - https://github.com/sergelogvinov/helm-charts/releases/download/victoria-metrics-storage-0.0.1/victoria-metrics-storage-0.0.1.tgz
     version: 0.0.1
-generated: "2026-11-28T04:45:50.285581186Z"
+generated: "2026-12-05T00:39:01.324333268Z"
