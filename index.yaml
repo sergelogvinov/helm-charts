@@ -9608,6 +9608,29 @@ entries:
   mongodb-backup:
   - apiVersion: v2
     appVersion: 8.0.10
+    created: "2026-12-05T00:49:35.138887953Z"
+    description: Mongo backup with restore checks
+    digest: 753245203030ab1efd4668c19ce2ff2f9db8ee70b4021cd210f8a90c5fe4c99a
+    home: https://github.com/sergelogvinov/helm-charts
+    icon: https://raw.githubusercontent.com/sergelogvinov/helm-charts/main/charts/mongodb-backup/icon.png
+    keywords:
+    - mongodb
+    - backup
+    - wal-g
+    maintainers:
+    - name: sergelogvinov
+      url: https://github.com/sergelogvinov
+    name: mongodb-backup
+    sources:
+    - https://github.com/sergelogvinov/helm-charts/tree/master/charts/mongodb-backup
+    - https://www.mongodb.com
+    - https://github.com/wal-g/wal-g
+    type: application
+    urls:
+    - https://github.com/sergelogvinov/helm-charts/releases/download/mongodb-backup-1.1.1/mongodb-backup-1.1.1.tgz
+    version: 1.1.1
+  - apiVersion: v2
+    appVersion: 8.0.10
     created: "2025-10-14T06:02:00.39766Z"
     description: Mongo backup with restore checks
     digest: 796db47b8acb26a373ed2318b61aefa99ee9f68a74a2b24e75d2a9845f30bf85
@@ -22613,4 +22636,4 @@ entries:
     urls:
     - https://github.com/sergelogvinov/helm-charts/releases/download/victoria-metrics-storage-0.0.1/victoria-metrics-storage-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-05T00:44:17.974994266Z"
+generated: "2026-12-05T00:49:35.139730274Z"
