@@ -155,6 +155,9 @@ podAnnotations: {}
 # -- Pod Security Context.
 # ref: https://kubernetes.io/docs/tasks/configure-pod-container/security-context/#set-the-security-context-for-a-pod
 podSecurityContext:
+  # sysctls:
+  #   - name: net.ipv6.conf.all.forwarding
+  #     value: "1"
   runAsUser: 0
   runAsGroup: 101
   fsGroup: 101
