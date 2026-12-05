@@ -6,7 +6,7 @@ metadata:
   labels:
     {{- include "clickhouse.labels" . | nindent 4 }}
     app.kubernetes.io/component: keeper
-  {{- with .Values.podlabels }}
+  {{- with .Values.podLabels }}
     {{- toYaml . | nindent 4 }}
   {{- end }}
 spec:
@@ -35,7 +35,7 @@ spec:
     volumeClaimTemplates:
       - name: data
         metadata:
-        {{- with .Values.podlabels }}
+        {{- with .Values.podLabels }}
           labels:
             {{- toYaml . | nindent 12 }}
         {{- end }}
@@ -61,7 +61,7 @@ spec:
     podTemplates:
       - name: {{ include "clickhouse.fullname" . }}
         metadata:
-          {{- with .Values.podlabels }}
+          {{- with .Values.podLabels }}
           labels:
             {{- toYaml . | nindent 12 }}
           {{- end }}

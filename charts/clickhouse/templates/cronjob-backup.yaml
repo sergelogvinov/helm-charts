@@ -5,7 +5,7 @@ kind: CronJob
 metadata:
   name: {{ include "clickhouse.fullname" . }}-backup
   labels:
-    {{- with .Values.podlabels }}
+    {{- with .Values.podLabels }}
     {{- toYaml . | nindent 4 }}
     {{- end }}
     {{- include "clickhouse.crontab.labels" . | nindent 4 }}
@@ -25,7 +25,7 @@ spec:
         metadata:
           name: {{ include "clickhouse.podfullname" . }}
           labels:
-            {{- with .Values.podlabels }}
+            {{- with .Values.podLabels }}
             {{- toYaml . | nindent 12 }}
             {{- end }}
             {{- include "clickhouse.crontab.selectorLabels" . | nindent 12 }}

@@ -4,7 +4,7 @@ kind: VerticalPodAutoscaler
 metadata:
   name: {{ include "clickhouse.fullname" . }}-backup
   labels:
-    {{- with .Values.podlabels }}
+    {{- with .Values.podLabels }}
     {{- toYaml . | nindent 4 }}
     {{- end }}
     {{- include "clickhouse.crontab.labels" . | nindent 4 }}

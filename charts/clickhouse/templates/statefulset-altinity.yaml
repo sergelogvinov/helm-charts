@@ -6,7 +6,7 @@ metadata:
   name: {{ include "clickhouse.fullname" . }}
   labels:
     {{- include "clickhouse.labels" . | nindent 4 }}
-  {{- with .Values.podlabels }}
+  {{- with .Values.podLabels }}
     {{- toYaml . | nindent 4 }}
   {{- end }}
 spec:
@@ -138,7 +138,7 @@ spec:
       - name: data
         # reclaimPolicy: Retain
         metadata:
-        {{- with .Values.podlabels }}
+        {{- with .Values.podLabels }}
           labels:
             {{- toYaml . | nindent 12 }}
         {{- end }}
@@ -164,7 +164,7 @@ spec:
     podTemplates:
       - name: {{ include "clickhouse.fullname" . }}
         metadata:
-          {{- with .Values.podlabels }}
+          {{- with .Values.podLabels }}
           labels:
             {{- toYaml . | nindent 12 }}
           {{- end }}
