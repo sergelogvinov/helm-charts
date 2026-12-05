@@ -17244,6 +17244,25 @@ entries:
     version: 0.1.0
   service-common:
   - apiVersion: v2
+    appVersion: 2.8.33
+    created: "2026-12-05T00:39:24.711597701Z"
+    description: Simple gateway with TLS auth
+    digest: cf5b984b9c9eca251e25da30ef43568cd9268bd34f47049f36e6e248e1523ad7
+    home: https://github.com/sergelogvinov/helm-charts
+    keywords:
+    - haproxy
+    - gateway
+    maintainers:
+    - name: sergelogvinov
+      url: https://github.com/sergelogvinov
+    name: service-common
+    sources:
+    - https://github.com/sergelogvinov/helm-charts/tree/master/charts/service-common
+    type: application
+    urls:
+    - https://github.com/sergelogvinov/helm-charts/releases/download/service-common-0.3.20/service-common-0.3.20.tgz
+    version: 0.3.20
+  - apiVersion: v2
     appVersion: 2.8.32
     created: "2026-11-19T09:23:11.414588299Z"
     description: Simple gateway with TLS auth
@@ -22532,4 +22551,4 @@ entries:
     urls:
     - https://github.com/sergelogvinov/helm-charts/releases/download/victoria-metrics-storage-0.0.1/victoria-metrics-storage-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-05T00:39:01.324333268Z"
+generated: "2026-12-05T00:39:24.713098879Z"
