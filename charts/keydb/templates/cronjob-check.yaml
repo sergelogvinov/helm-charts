@@ -92,7 +92,7 @@ spec:
                 volumeClaimTemplate:
                   metadata:
                     labels:
-                      {{- with .Values.podlabels }}
+                      {{- with .Values.podLabels }}
                       {{- toYaml . | nindent 22 }}
                       {{- end }}
                       {{- include "keydb.crontab.labels" . | nindent 22 }}
