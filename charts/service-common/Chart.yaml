@@ -14,7 +14,7 @@ maintainers:
     url: https://github.com/sergelogvinov
 #
 # Versions are expected to follow Semantic Versioning (https://semver.org/)
-version: 0.3.19
+version: 0.3.20
 #
 # renovate: datasource=docker depName=haproxy
-appVersion: 2.8.32
+appVersion: 2.8.33
