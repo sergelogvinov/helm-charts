@@ -104,10 +104,12 @@ data:
     iptables  -t nat -I POSTROUTING -o eth0 -j MASQUERADE ||:
     ip6tables -t nat -I POSTROUTING -o eth0 -j MASQUERADE ||:
 
+    [ -d /dev/net ] || mkdir -p /dev/net
+    [ -f /dev/net/tun ] || mknod /dev/net/tun c 10 200
+    chmod 660 /dev/net/tun ||:
+
   start.sh: |-
     #!/bin/sh
-    mkdir -p /dev/net
-    mknod /dev/net/tun c 10 200
     exec openvpn --config /etc/openvpn/server/server.conf $@
 
   users.list: |-

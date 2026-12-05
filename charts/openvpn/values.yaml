@@ -171,7 +171,6 @@ securityContext:
   capabilities:
     add:
       - NET_ADMIN
-      - MKNOD
       - SETUID
       - SETGID
     drop:

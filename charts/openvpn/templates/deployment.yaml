@@ -52,6 +52,7 @@ spec:
               add:
                 - NET_ADMIN
                 - NET_RAW
+                - MKNOD
               drop:
                 - ALL
             runAsNonRoot: false
@@ -62,6 +63,8 @@ spec:
           volumeMounts:
             - name: scripts
               mountPath: /entrypoint
+            - name: dev-net
+              mountPath: /dev/net
       containers:
         - name: {{ .Chart.Name }}
           securityContext:
@@ -86,6 +89,8 @@ spec:
               mountPath: /etc/openvpn/certs
             - name: auth
               mountPath: /etc/openvpn/auth
+            - name: dev-net
+              mountPath: /dev/net
             - name: tmp
               mountPath: /tmp
           resources:
@@ -217,5 +222,7 @@ spec:
             items:
               - key: corefile
                 path: Corefile
+        - name: dev-net
+          emptyDir: {}
         - name: tmp
           emptyDir: {}
