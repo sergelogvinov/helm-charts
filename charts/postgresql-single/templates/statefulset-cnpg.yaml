@@ -10,7 +10,7 @@ metadata:
   {{- end }}
   labels:
     {{- include "postgresql-single.labels" . | nindent 4 }}
-    {{- with .Values.podlabels }}
+    {{- with .Values.podLabels }}
     {{- toYaml . | nindent 4 }}
     {{- end }}
 spec:
@@ -25,7 +25,7 @@ spec:
     {{- end}}
     labels:
       {{- include "postgresql-single.selectorLabels" . | nindent 6 }}
-      {{- with .Values.podlabels }}
+      {{- with .Values.podLabels }}
       {{- toYaml . | nindent 6 }}
       {{- end }}
   enablePDB: {{ .Values.podDisruptionBudget.create }}

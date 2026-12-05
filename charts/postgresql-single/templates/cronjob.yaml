@@ -6,7 +6,7 @@ kind: CronJob
 metadata:
   name: {{ include "postgresql-single.fullname" . }}-backup
   labels:
-    {{- with .Values.podlabels }}
+    {{- with .Values.podLabels }}
     {{- toYaml . | nindent 4 }}
     {{- end }}
     {{- include "postgresql-single.crontab.labels" . | nindent 4 }}
@@ -26,7 +26,7 @@ spec:
         metadata:
           name: {{ include "postgresql-single.fullname" . }}
           labels:
-            {{- with .Values.podlabels }}
+            {{- with .Values.podLabels }}
             {{- toYaml . | nindent 12 }}
             {{- end }}
             {{- include "postgresql-single.crontab.selectorLabels" . | nindent 12 }}
@@ -151,7 +151,7 @@ metadata:
   name: {{ include "postgresql-single.fullname" . }}
   labels:
     {{- include "postgresql-single.labels" . | nindent 4 }}
-    {{- with .Values.podlabels }}
+    {{- with .Values.podLabels }}
     {{- toYaml . | nindent 4 }}
     {{- end }}
 spec:

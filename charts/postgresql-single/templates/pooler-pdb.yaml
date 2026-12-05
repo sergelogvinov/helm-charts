@@ -8,7 +8,7 @@ metadata:
   name: {{ include "postgresql-single.fullname" $ }}-{{ $name }}
   labels:
     {{- include "postgresql-single.labels" $ | nindent 4 }}
-    {{- with $.Values.podlabels }}
+    {{- with $.Values.podLabels }}
     {{- toYaml . | nindent 4 }}
     {{- end }}
 spec:

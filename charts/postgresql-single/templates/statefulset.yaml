@@ -5,7 +5,7 @@ metadata:
   name: {{ include "postgresql-single.fullname" . }}
   labels:
     {{- include "postgresql-single.labels" . | nindent 4 }}
-    {{- with .Values.podlabels }}
+    {{- with .Values.podLabels }}
     {{- toYaml . | nindent 4 }}
     {{- end }}
 spec:
@@ -34,7 +34,7 @@ spec:
       {{- end}}
       labels:
         {{- include "postgresql-single.selectorLabels" . | nindent 8 }}
-        {{- with .Values.podlabels }}
+        {{- with .Values.podLabels }}
         {{- toYaml . | nindent 8 }}
         {{- end }}
     spec:
