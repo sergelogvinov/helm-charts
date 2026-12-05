@@ -6672,6 +6672,28 @@ entries:
     version: 0.0.1
   infisical:
   - apiVersion: v2
+    appVersion: v0.167.23
+    created: "2026-12-05T00:39:38.608413911Z"
+    description: nfisical is the open-source platform for secrets, certificates, and
+      privileged access management.
+    digest: ccf1905f008f98c73bd8b82e9401fe525195e90b165b0f6ef02c95ff11f3eaf6
+    home: https://github.com/sergelogvinov/helm-charts
+    icon: https://raw.githubusercontent.com/sergelogvinov/helm-charts/main/charts/infisical/icon.png
+    keywords:
+    - infisical
+    - secrets
+    maintainers:
+    - name: sergelogvinov
+      url: https://github.com/sergelogvinov
+    name: infisical
+    sources:
+    - https://github.com/sergelogvinov/helm-charts/tree/master/charts/infisical
+    - https://github.com/Infisical/infisical
+    type: application
+    urls:
+    - https://github.com/sergelogvinov/helm-charts/releases/download/infisical-0.8.4/infisical-0.8.4.tgz
+    version: 0.8.4
+  - apiVersion: v2
     appVersion: v0.167.13
     created: "2026-11-19T09:22:47.832886213Z"
     description: nfisical is the open-source platform for secrets, certificates, and
@@ -22551,4 +22573,4 @@ entries:
     urls:
     - https://github.com/sergelogvinov/helm-charts/releases/download/victoria-metrics-storage-0.0.1/victoria-metrics-storage-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-05T00:39:24.713098879Z"
+generated: "2026-12-05T00:39:38.609116625Z"
