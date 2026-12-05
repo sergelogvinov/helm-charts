@@ -1,1 +1,1 @@
-- update cloudflare/cloudflared (2026.11.1 → 2026.11.2)
+- update cloudflare/cloudflared (2026.11.2 → 2026.12.0)
