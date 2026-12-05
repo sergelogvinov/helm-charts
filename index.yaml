@@ -17833,6 +17833,26 @@ entries:
     version: 0.1.0
   skipper:
   - apiVersion: v2
+    appVersion: v0.29.1
+    created: "2026-12-05T00:44:17.974031218Z"
+    description: Ingress controller for Kubernetes
+    digest: a78e4231fb36780c1d147bfe1da2459ee3bd5604c5a22f7ebade16c346d27e7e
+    home: https://github.com/sergelogvinov/helm-charts
+    icon: https://raw.githubusercontent.com/sergelogvinov/helm-charts/main/charts/skipper/icon.png
+    keywords:
+    - ingress-controller
+    - skipper
+    maintainers:
+    - name: sergelogvinov
+      url: https://github.com/sergelogvinov
+    name: skipper
+    sources:
+    - https://github.com/sergelogvinov/helm-charts/tree/main/charts/skipper
+    type: application
+    urls:
+    - https://github.com/sergelogvinov/helm-charts/releases/download/skipper-0.10.0/skipper-0.10.0.tgz
+    version: 0.10.0
+  - apiVersion: v2
     appVersion: v0.28.76
     created: "2026-11-19T09:23:28.066715055Z"
     description: Ingress controller for Kubernetes
@@ -22593,4 +22613,4 @@ entries:
     urls:
     - https://github.com/sergelogvinov/helm-charts/releases/download/victoria-metrics-storage-0.0.1/victoria-metrics-storage-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-05T00:40:05.918477838Z"
+generated: "2026-12-05T00:44:17.974994266Z"
