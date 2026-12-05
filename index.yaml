@@ -7734,6 +7734,29 @@ entries:
   keydb:
   - apiVersion: v2
     appVersion: 6.3.3
+    created: "2026-12-05T00:51:02.848099008Z"
+    description: KeyDB with TLS, backup/restore support
+    digest: c02fd31f97e595da4f8e6080dca1af4d2f45832bd30c349f4dccc09a99f34c5e
+    home: https://github.com/sergelogvinov/helm-charts
+    icon: https://raw.githubusercontent.com/sergelogvinov/helm-charts/main/charts/keydb/icon.svg
+    keywords:
+    - keydb
+    - redis
+    - wal-g
+    maintainers:
+    - name: sergelogvinov
+      url: https://github.com/sergelogvinov
+    name: keydb
+    sources:
+    - https://github.com/sergelogvinov/helm-charts/tree/master/charts/keydb
+    - https://docs.keydb.dev
+    - https://github.com/wal-g/wal-g
+    type: application
+    urls:
+    - https://github.com/sergelogvinov/helm-charts/releases/download/keydb-0.36.1/keydb-0.36.1.tgz
+    version: 0.36.1
+  - apiVersion: v2
+    appVersion: 6.3.3
     created: "2026-11-27T14:41:08.612273946Z"
     description: KeyDB with TLS, backup/restore support
     digest: 710a0da38fb80eb37c8f44807becf86c610a5b3b78f8024334f9208e9cdc6932
@@ -22636,4 +22659,4 @@ entries:
     urls:
     - https://github.com/sergelogvinov/helm-charts/releases/download/victoria-metrics-storage-0.0.1/victoria-metrics-storage-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-05T00:49:35.139730274Z"
+generated: "2026-12-05T00:51:02.849317172Z"
