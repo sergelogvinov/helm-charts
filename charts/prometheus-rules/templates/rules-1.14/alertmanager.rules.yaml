@@ -146,5 +146,19 @@ https://github.com/prometheus-community/helm-charts/tree/main/charts/kube-promet
       labels:
         severity: critical
 {{- end }}
+{{- if not (.Values.defaultRules.disabled.AlertmanagerClusterFailedPeers | default false) }}
+    - alert: AlertmanagerClusterFailedPeers
+      annotations:
+        description: Alertmanager {{`{{`}} $labels.namespace {{`}}`}}/{{`{{`}} $labels.pod{{`}}`}} has {{`{{`}} $value {{`}}`}} failed peers in the {{`{{`}}$labels.job{{`}}`}} cluster.
+        runbook_url: {{ .Values.defaultRules.runbookUrl }}/alertmanager/alertmanagerclusterfailedpeers
+        summary: An Alertmanager instance has failed peers in the cluster.
+      expr: |-
+        # Without max_over_time, failed scrapes could create false negatives, see
+        # https://www.robustperception.io/alerting-on-gauges-in-prometheus-2-0 for details.
+        max_over_time(alertmanager_cluster_failed_peers{job="kubernetes-service-endpoints",app_kubernetes_io_name="alertmanager",container="alertmanager",kubernetes_namespace="{{ .Release.Namespace }}"}[5m]) > 0
+      for: 15m
+      labels:
+        severity: warning
+{{- end }}
 {{- end }}
 {{- end }}

@@ -1,1 +1,1 @@
-- fix: alerts
+- chore: update dependency
