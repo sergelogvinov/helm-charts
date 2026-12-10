@@ -16885,6 +16885,26 @@ entries:
     version: 0.2.6
   registry-mirrors:
   - apiVersion: v2
+    appVersion: v2.1.24
+    created: "2026-12-10T03:32:53.105900365Z"
+    description: Container registry mirror
+    digest: fa94c21aba1e4ddde640be4735aed2c61e63b57878820cf82f4efe6f4376b8a6
+    home: https://github.com/sergelogvinov/helm-charts
+    icon: https://raw.githubusercontent.com/sergelogvinov/helm-charts/main/charts/registry-mirrors/icon.png
+    keywords:
+    - containerd
+    - docker mirror
+    maintainers:
+    - name: sergelogvinov
+      url: https://github.com/sergelogvinov
+    name: registry-mirrors
+    sources:
+    - https://github.com/sergelogvinov/helm-charts/tree/master/charts/registry-mirrors
+    type: application
+    urls:
+    - https://github.com/sergelogvinov/helm-charts/releases/download/registry-mirrors-2.1.0/registry-mirrors-2.1.0.tgz
+    version: 2.1.0
+  - apiVersion: v2
     appVersion: v2.1.23
     created: "2026-11-03T09:37:17.830530984Z"
     description: Container registry mirror
@@ -22791,4 +22811,4 @@ entries:
     urls:
     - https://github.com/sergelogvinov/helm-charts/releases/download/victoria-metrics-storage-0.0.1/victoria-metrics-storage-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-10T03:01:45.273283025Z"
+generated: "2026-12-10T03:32:53.107599329Z"
