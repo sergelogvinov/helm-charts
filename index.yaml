@@ -14800,6 +14800,27 @@ entries:
   prometheus-rules:
   - apiVersion: v2
     appVersion: 2.40.0
+    created: "2026-12-10T03:01:45.272290604Z"
+    description: Static prometheus/victoria metrics common rules
+    digest: acf5d14aacaba526e88c56c20772016e30b90b3723336f022cd97f85eb21c43b
+    home: https://github.com/sergelogvinov/helm-charts
+    icon: https://raw.githubusercontent.com/prometheus/prometheus.github.io/master/assets/prometheus_logo-cb55bb5c346.png
+    keywords:
+    - prometheus
+    - victoria-metrics
+    - metrics
+    maintainers:
+    - name: sergelogvinov
+      url: https://github.com/sergelogvinov
+    name: prometheus-rules
+    sources:
+    - https://github.com/sergelogvinov/helm-charts/tree/main/charts/prometheus-rules
+    type: application
+    urls:
+    - https://github.com/sergelogvinov/helm-charts/releases/download/prometheus-rules-0.3.15/prometheus-rules-0.3.15.tgz
+    version: 0.3.15
+  - apiVersion: v2
+    appVersion: 2.40.0
     created: "2026-09-08T08:29:37.443104153Z"
     description: Static prometheus/victoria metrics common rules
     digest: b3b93a4b77c2652b26ab109001791ea53a85964d45b3da2a84cff90ff7cfcd8a
@@ -22770,4 +22791,4 @@ entries:
     urls:
     - https://github.com/sergelogvinov/helm-charts/releases/download/victoria-metrics-storage-0.0.1/victoria-metrics-storage-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-05T06:10:25.18261858Z"
+generated: "2026-12-10T03:01:45.273283025Z"
