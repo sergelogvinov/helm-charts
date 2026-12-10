@@ -1,1 +1,1 @@
-- update ghcr.io/project-zot/zot ghcr.io/project-zot/zot ghcr.io/project-zot/zot (v2.1.22 → v2.1.23)
+- fix(container): update ghcr.io/project-zot/zot (v2.1.23 → v2.1.24)

@@ -23,9 +23,9 @@ spec:
   duration: 87600h # 10y
   renewBefore: 2160h # 1m
   privateKey:
-    algorithm: ECDSA
     encoding: PKCS1
-    size: 256
+    algorithm: ECDSA
+    size: 384
   isCA: true
   issuerRef:
     name: {{ include "registry-mirrors.fullname" . }}-issuer
@@ -56,9 +56,9 @@ spec:
   renewBefore: 8760h # 1y
   privateKey:
     rotationPolicy: Always
-    algorithm: ECDSA
     encoding: PKCS1
-    size: 256
+    algorithm: ECDSA
+    size: 384
   usages:
     - server auth
     - client auth
@@ -87,9 +87,9 @@ spec:
   renewBefore: 4380h # 6m
   privateKey:
     rotationPolicy: Always
-    algorithm: ECDSA
     encoding: PKCS1
-    size: 256
+    algorithm: ECDSA
+    size: 384
   usages:
     - client auth
   isCA: false
