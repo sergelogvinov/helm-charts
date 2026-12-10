@@ -11,9 +11,9 @@ data:
       "storage": {
         "rootDirectory": "/var/lib/registry",
         "commit": true,
-        "gc": true,
-        "gcDelay": "1h",
-        "gcInterval": "12h"
+        "gc": false,
+        "gcDelay": "0",
+        "gcInterval": "0"
       },
       "http": {
         "address": "0.0.0.0", "port": "8080",
@@ -54,7 +54,6 @@ data:
               "onDemand": true,
               "maxRetries": 3,
               "retryDelay": "5s",
-              "preserveDigest": true,
               "onlySigned": false,
               "syncTimeout": "5m",
               "content": [
