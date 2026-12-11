@@ -1,1 +1,1 @@
-- update ghcr.io/sergelogvinov/github-actions-runner (2.338.0 → 2.338.2)
+- update ghcr.io/project-zot/zot ghcr.io/project-zot/zot (v2.1.23 → v2.1.24)
