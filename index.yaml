@@ -3628,6 +3628,26 @@ entries:
     version: 0.1.0
   cloudflare-tunnel:
   - apiVersion: v2
+    appVersion: 2026.12.2
+    created: "2026-12-19T05:34:36.325118576Z"
+    description: Cloudflared tunnel deployment
+    digest: 66e9f2345f5a4ac1d222023ba0b41f9636e27e416006eeaaa9f988c63201ac9c
+    home: https://github.com/sergelogvinov/helm-charts
+    keywords:
+    - cloudflare
+    - cloudflare-tunnel
+    maintainers:
+    - name: sergelogvinov
+      url: https://github.com/sergelogvinov
+    name: cloudflare-tunnel
+    sources:
+    - https://github.com/sergelogvinov/helm-charts/tree/master/charts/cloudflare-tunnel
+    - https://github.com/cloudflare/cloudflared
+    type: application
+    urls:
+    - https://github.com/sergelogvinov/helm-charts/releases/download/cloudflare-tunnel-0.4.1/cloudflare-tunnel-0.4.1.tgz
+    version: 0.4.1
+  - apiVersion: v2
     appVersion: 2026.12.0
     created: "2026-12-05T00:40:05.916011125Z"
     description: Cloudflared tunnel deployment
@@ -22896,4 +22916,4 @@ entries:
     urls:
     - https://github.com/sergelogvinov/helm-charts/releases/download/victoria-metrics-storage-0.0.1/victoria-metrics-storage-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-11T16:09:09.870024914Z"
+generated: "2026-12-19T05:34:36.514565884Z"
