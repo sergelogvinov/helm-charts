@@ -1,1 +1,1 @@
-- update haproxy (2.8.32 → 2.8.33)
+- update haproxy (2.8.33 → 2.8.34)
