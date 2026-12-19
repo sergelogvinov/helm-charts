@@ -1,1 +1,1 @@
-- fix(container): empty securityContext
+- update altinity/clickhouse-backup (2.8.3 → 2.8.5)
