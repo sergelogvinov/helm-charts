@@ -1,1 +1,1 @@
-- update ghcr.io/zalando/skipper (v0.29.1 → v0.29.10)
+- update ghcr.io/zalando/skipper (v0.29.10 → v0.30.9)
