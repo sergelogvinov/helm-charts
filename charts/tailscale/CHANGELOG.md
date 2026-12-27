@@ -1,1 +1,1 @@
-- add mss mangle option for tailscale
+- update ghcr.io/sergelogvinov/tailscale ghcr.io/sergelogvinov/tailscale ghcr.io/sergelogvinov/tailscale (1.104.7 → 1.106.6)
