@@ -140,6 +140,27 @@ entries:
     version: 0.1.0
   bitwarden:
   - apiVersion: v2
+    appVersion: 1.38.0
+    created: "2026-12-27T08:04:14.574266495Z"
+    description: A Helm chart to deploy Bitwarden.
+    digest: 0a942002edbae10e74f6bf5e67c9e09a842688f2023d1c160b64b1276003ba31
+    home: https://github.com/sergelogvinov/helm-charts
+    icon: https://raw.githubusercontent.com/bitwarden/brand/master/icons/icon-square.svg
+    keywords:
+    - vaultwarden
+    - bitwarden
+    maintainers:
+    - name: sergelogvinov
+      url: https://github.com/sergelogvinov
+    name: bitwarden
+    sources:
+    - https://github.com/sergelogvinov/helm-charts/tree/master/charts/bitwarden
+    - https://github.com/dani-garcia/vaultwarden
+    type: application
+    urls:
+    - https://github.com/sergelogvinov/helm-charts/releases/download/bitwarden-0.11.0/bitwarden-0.11.0.tgz
+    version: 0.11.0
+  - apiVersion: v2
     appVersion: 1.37.5
     created: "2026-11-03T09:35:51.126644843Z"
     description: A Helm chart to deploy Bitwarden.
@@ -23049,4 +23070,4 @@ entries:
     urls:
     - https://github.com/sergelogvinov/helm-charts/releases/download/victoria-metrics-storage-0.0.1/victoria-metrics-storage-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-27T08:03:38.581467257Z"
+generated: "2026-12-27T08:04:14.575293964Z"
