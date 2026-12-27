@@ -1,1 +1,1 @@
-- update ghcr.io/sergelogvinov/teamcity (2026.2.1 → 2026.2.2)
+- update ghcr.io/sergelogvinov/teamcity (2026.2.2 → 2026.3.1)
