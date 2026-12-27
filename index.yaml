@@ -6636,6 +6636,27 @@ entries:
     version: 1.0.0
   headscale:
   - apiVersion: v2
+    appVersion: v0.29.9
+    created: "2026-12-27T08:03:38.580070447Z"
+    description: A Helm chart
+    digest: 4f3971d4239e9ff872970e93d85d7a66f8cd357021b095f3884187c6b69ac5ea
+    home: https://github.com/sergelogvinov/helm-charts
+    icon: https://raw.githubusercontent.com/sergelogvinov/helm-charts/main/charts/headscale/icon.png
+    keywords:
+    - headscale
+    - vpn
+    maintainers:
+    - name: sergelogvinov
+      url: https://github.com/sergelogvinov
+    name: headscale
+    sources:
+    - https://github.com/sergelogvinov/helm-charts/tree/master/charts/headscale
+    - https://github.com/juanfont/headscale
+    type: application
+    urls:
+    - https://github.com/sergelogvinov/helm-charts/releases/download/headscale-0.1.6/headscale-0.1.6.tgz
+    version: 0.1.6
+  - apiVersion: v2
     appVersion: v0.29.8
     created: "2026-11-27T14:21:12.915968526Z"
     description: A Helm chart
@@ -23028,4 +23049,4 @@ entries:
     urls:
     - https://github.com/sergelogvinov/helm-charts/releases/download/victoria-metrics-storage-0.0.1/victoria-metrics-storage-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-27T08:03:11.885757955Z"
+generated: "2026-12-27T08:03:38.581467257Z"
