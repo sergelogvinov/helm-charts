@@ -117,6 +117,8 @@ spec:
                   fieldPath: metadata.name
             - name: ACTIONS_RUNNER_REQUIRE_JOB_CONTAINER
               value: "false"
+            - name: GITHUB_ACTIONS_RUNNER_FORCED_NODE_VERSION
+              value: "node24"
             - name: RUNNER_WORK_FOLDER
               value: /builds
             {{- if .Values.proxy.enabled }}
