@@ -4494,6 +4494,29 @@ entries:
   github-actions-runner:
   - apiVersion: v2
     appVersion: 2.339.1
+    created: "2026-12-27T07:29:21.546976153Z"
+    description: Github Actions with container registry and mirrors
+    digest: a78e2cafdecf32b39a532209608a372b01513415774bee08c37b6c630874cffe
+    home: https://github.com/sergelogvinov/helm-charts
+    icon: https://avatars.githubusercontent.com/u/44036562
+    keywords:
+    - github-actions
+    - container
+    - docker-registry
+    - docker-mirror
+    maintainers:
+    - name: sergelogvinov
+      url: https://github.com/sergelogvinov
+    name: github-actions-runner
+    sources:
+    - https://github.com/sergelogvinov/helm-charts/tree/master/charts/github-actions-runner
+    - https://github.com/actions/actions-runner-controller.git
+    type: application
+    urls:
+    - https://github.com/sergelogvinov/helm-charts/releases/download/github-actions-runner-2.24.5/github-actions-runner-2.24.5.tgz
+    version: 2.24.5
+  - apiVersion: v2
+    appVersion: 2.339.1
     created: "2026-12-27T06:59:16.720279084Z"
     description: Github Actions with container registry and mirrors
     digest: eb3aa3fda5d2c0297ed3da8379644e96dd9dd50ae5c125e3d9f1b1d0c7cd6868
@@ -22958,4 +22981,4 @@ entries:
     urls:
     - https://github.com/sergelogvinov/helm-charts/releases/download/victoria-metrics-storage-0.0.1/victoria-metrics-storage-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-27T06:59:16.912251421Z"
+generated: "2026-12-27T07:29:21.548444714Z"
