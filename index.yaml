@@ -972,6 +972,30 @@ entries:
   clickhouse:
   - apiVersion: v2
     appVersion: 26.10.5
+    created: "2026-12-28T07:42:27.598971997Z"
+    description: Clickhouse chart for Kubernetes
+    digest: 47e0272fc6981febf12b493e6eba679435f8f94c42909dd30835e70bdd2de9b1
+    home: https://github.com/sergelogvinov/helm-charts
+    icon: https://github.com/ClickHouse/clickhouse-docs/raw/84f38d893eb7e561c7296279d7953b6a508ec413/static/img/clickhouse-logo.svg
+    keywords:
+    - database
+    - clickhouse
+    - clickhouse-backup
+    - altinity
+    maintainers:
+    - name: sergelogvinov
+      url: https://github.com/sergelogvinov
+    name: clickhouse
+    sources:
+    - https://github.com/sergelogvinov/helm-charts/tree/master/charts/clickhouse
+    - https://github.com/ClickHouse/ClickHouse
+    - https://hub.docker.com/r/clickhouse/clickhouse-server
+    type: application
+    urls:
+    - https://github.com/sergelogvinov/helm-charts/releases/download/clickhouse-0.22.7/clickhouse-0.22.7.tgz
+    version: 0.22.7
+  - apiVersion: v2
+    appVersion: 26.10.5
     created: "2026-12-05T01:04:39.702536822Z"
     description: Clickhouse chart for Kubernetes
     digest: 3b1217a230912614d4d55880ef27918e234771fa0a330b4c2d3572ad4f0f9930
@@ -23092,4 +23116,4 @@ entries:
     urls:
     - https://github.com/sergelogvinov/helm-charts/releases/download/victoria-metrics-storage-0.0.1/victoria-metrics-storage-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-28T07:31:24.82669444Z"
+generated: "2026-12-28T07:42:27.599916245Z"
