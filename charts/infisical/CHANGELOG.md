@@ -1,1 +1,1 @@
-- update infisical/infisical (v0.167.25 → v0.167.31)
+- update infisical/infisical (v0.167.31 → v0.167.32)
